@@ -1,0 +1,114 @@
+Reading from Hub: circlestone-labs/Anima/split_files/diffusion_models/anima-base-v1.0.safetensors (revision=main)
+Total parameters: 2.09 B (685 tensors)
+
+Dtype breakdown   3.9 GB total size:
+  BF16                   3.9 GB  (100.0%)
+
+Tensor hierarchy
+└── net                                     (  3.9 GB, 100.0%)
+    ├── blocks                              (  3.6 GB, 92.7%)
+    │   └── [0-27]                          (  3.6 GB, 92.7%)
+    │       ├── mlp                         (  1.8 GB, 44.9%)
+    │       │   ├── layer1                  (896.0 MB, 22.5%)
+    │       │   │   └── weight              (896.0 MB, 22.5% | BF16)  [8192, 2048]
+    │       │   └── layer2                  (896.0 MB, 22.5%)
+    │       │       └── weight              (896.0 MB, 22.5% | BF16)  [2048, 8192]
+    │       ├── self_attn                   (896.0 MB, 22.5%)
+    │       │   ├── k_proj                  (224.0 MB,  5.6%)
+    │       │   │   └── weight              (224.0 MB,  5.6% | BF16)  [2048, 2048]
+    │       │   ├── output_proj             (224.0 MB,  5.6%)
+    │       │   │   └── weight              (224.0 MB,  5.6% | BF16)  [2048, 2048]
+    │       │   ├── q_proj                  (224.0 MB,  5.6%)
+    │       │   │   └── weight              (224.0 MB,  5.6% | BF16)  [2048, 2048]
+    │       │   ├── v_proj                  (224.0 MB,  5.6%)
+    │       │   │   └── weight              (224.0 MB,  5.6% | BF16)  [2048, 2048]
+    │       │   ├── k_norm                  (  7.0 KB,  0.0%)
+    │       │   │   └── weight              (  7.0 KB,  0.0% | BF16)  [128]
+    │       │   └── q_norm                  (  7.0 KB,  0.0%)
+    │       │       └── weight              (  7.0 KB,  0.0% | BF16)  [128]
+    │       ├── cross_attn                  (672.0 MB, 16.8%)
+    │       │   ├── output_proj             (224.0 MB,  5.6%)
+    │       │   │   └── weight              (224.0 MB,  5.6% | BF16)  [2048, 2048]
+    │       │   ├── q_proj                  (224.0 MB,  5.6%)
+    │       │   │   └── weight              (224.0 MB,  5.6% | BF16)  [2048, 2048]
+    │       │   ├── k_proj                  (112.0 MB,  2.8%)
+    │       │   │   └── weight              (112.0 MB,  2.8% | BF16)  [2048, 1024]
+    │       │   ├── v_proj                  (112.0 MB,  2.8%)
+    │       │   │   └── weight              (112.0 MB,  2.8% | BF16)  [2048, 1024]
+    │       │   ├── k_norm                  (  7.0 KB,  0.0%)
+    │       │   │   └── weight              (  7.0 KB,  0.0% | BF16)  [128]
+    │       │   └── q_norm                  (  7.0 KB,  0.0%)
+    │       │       └── weight              (  7.0 KB,  0.0% | BF16)  [128]
+    │       ├── adaln_modulation_cross_attn (112.0 MB,  2.8%)
+    │       │   └── [1-2]                   (112.0 MB,  2.8%)
+    │       │       └── weight              (112.0 MB,  2.8% | BF16)  [256, 2048]
+    │       ├── adaln_modulation_mlp        (112.0 MB,  2.8%)
+    │       │   └── [1-2]                   (112.0 MB,  2.8%)
+    │       │       └── weight              (112.0 MB,  2.8% | BF16)  [256, 2048]
+    │       └── adaln_modulation_self_attn  (112.0 MB,  2.8%)
+    │           └── [1-2]                   (112.0 MB,  2.8%)
+    │               └── weight              (112.0 MB,  2.8% | BF16)  [256, 2048]
+    ├── llm_adapter                         (256.9 MB,  6.4%)
+    │   ├── blocks                          (192.1 MB,  4.8%)
+    │   │   └── [0-5]                       (192.1 MB,  4.8%)
+    │   │       ├── mlp                     ( 96.1 MB,  2.4%)
+    │   │       │   └── [0,2]               ( 96.1 MB,  2.4%)
+    │   │       │       ├── weight          ( 96.0 MB,  2.4% | BF16)  [4096, 1024]
+    │   │       │       └── bias            ( 60.0 KB,  0.0% | BF16)  [4096]
+    │   │       ├── cross_attn              ( 48.0 MB,  1.2%)
+    │   │       │   ├── k_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── o_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── q_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── v_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── k_norm              (  768  B,  0.0%)
+    │   │       │   │   └── weight          (  768  B,  0.0% | BF16)  [64]
+    │   │       │   └── q_norm              (  768  B,  0.0%)
+    │   │       │       └── weight          (  768  B,  0.0% | BF16)  [64]
+    │   │       ├── self_attn               ( 48.0 MB,  1.2%)
+    │   │       │   ├── k_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── o_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── q_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── v_proj              ( 12.0 MB,  0.3%)
+    │   │       │   │   └── weight          ( 12.0 MB,  0.3% | BF16)  [1024, 1024]
+    │   │       │   ├── k_norm              (  768  B,  0.0%)
+    │   │       │   │   └── weight          (  768  B,  0.0% | BF16)  [64]
+    │   │       │   └── q_norm              (  768  B,  0.0%)
+    │   │       │       └── weight          (  768  B,  0.0% | BF16)  [64]
+    │   │       ├── norm_cross_attn         ( 12.0 KB,  0.0%)
+    │   │       │   └── weight              ( 12.0 KB,  0.0% | BF16)  [1024]
+    │   │       ├── norm_mlp                ( 12.0 KB,  0.0%)
+    │   │       │   └── weight              ( 12.0 KB,  0.0% | BF16)  [1024]
+    │   │       └── norm_self_attn          ( 12.0 KB,  0.0%)
+    │   │           └── weight              ( 12.0 KB,  0.0% | BF16)  [1024]
+    │   ├── embed                           ( 62.8 MB,  1.6%)
+    │   │   └── weight                      ( 62.8 MB,  1.6% | BF16)  [32128, 1024]
+    │   ├── out_proj                        (  2.0 MB,  0.1%)
+    │   │   ├── weight                      (  2.0 MB,  0.1% | BF16)  [1024, 1024]
+    │   │   └── bias                        (  2.0 KB,  0.0% | BF16)  [1024]
+    │   └── norm                            (  2.0 KB,  0.0%)
+    │       └── weight                      (  2.0 KB,  0.0% | BF16)  [1024]
+    ├── t_embedder                          ( 32.0 MB,  0.8%)
+    │   └── 1                               ( 32.0 MB,  0.8%)
+    │       ├── linear_2                    ( 24.0 MB,  0.6%)
+    │       │   └── weight                  ( 24.0 MB,  0.6% | BF16)  [6144, 2048]
+    │       └── linear_1                    (  8.0 MB,  0.2%)
+    │           └── weight                  (  8.0 MB,  0.2% | BF16)  [2048, 2048]
+    ├── final_layer                         (  3.2 MB,  0.1%)
+    │   ├── adaln_modulation                (  3.0 MB,  0.1%)
+    │   │   └── [1-2]                       (  3.0 MB,  0.1%)
+    │   │       └── weight                  (  3.0 MB,  0.1% | BF16)  [256, 2048]
+    │   └── linear                          (256.0 KB,  0.0%)
+    │       └── weight                      (256.0 KB,  0.0% | BF16)  [64, 2048]
+    ├── x_embedder                          (272.0 KB,  0.0%)
+    │   └── proj                            (272.0 KB,  0.0%)
+    │       └── 1                           (272.0 KB,  0.0%)
+    │           └── weight                  (272.0 KB,  0.0% | BF16)  [2048, 68]
+    └── t_embedding_norm                    (  4.0 KB,  0.0%)
+        └── weight                          (  4.0 KB,  0.0% | BF16)  [2048]

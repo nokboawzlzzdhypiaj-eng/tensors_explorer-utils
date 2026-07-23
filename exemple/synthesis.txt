@@ -1,0 +1,7 @@
+anima :          2.09B param (685 tensors for  3.9 GB)
+sd_xl_base :     3.47B param (2515 tensors for 6.5 GB)
+zImage-turbo :   6.15B param (521 tensors for 22.9 GB)
+flux-2-klein :   9.08B param (201 tensors for 16.9 GB)
+flux1-dev :     11.90B param (780 tensors for 22.2 GB)
+Krea-2-Turbo :  12.82B param (430 tensors for 23.3 GB)
+flux2-dev :     32.22B param (299 tensors for 60.0 GB)

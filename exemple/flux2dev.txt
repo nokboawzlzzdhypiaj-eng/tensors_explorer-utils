@@ -1,0 +1,75 @@
+Reading from Hub: black-forest-labs/FLUX.2-dev/flux2-dev.safetensors (revision=main)
+Total parameters: 32.22 B (299 tensors)
+
+Dtype breakdown  60.0 GB total size:
+  BF16                  60.0 GB  (100.0%)
+
+Tensor hierarchy
+├── single_blocks                ( 43.9 GB, 73.1%)
+│   └── [0-47]                   ( 43.9 GB, 73.1%)
+│       ├── linear1              ( 30.4 GB, 50.6%)
+│       │   └── weight           ( 30.4 GB, 50.6% | BF16)  [55296, 6144]
+│       ├── linear2              ( 13.5 GB, 22.5%)
+│       │   └── weight           ( 13.5 GB, 22.5% | BF16)  [6144, 24576]
+│       └── norm                 ( 24.0 KB,  0.0%)
+│           ├── key_norm         ( 12.0 KB,  0.0%)
+│           │   └── scale        ( 12.0 KB,  0.0% | BF16)  [128]
+│           └── query_norm       ( 12.0 KB,  0.0%)
+│               └── scale        ( 12.0 KB,  0.0% | BF16)  [128]
+├── double_blocks                ( 14.6 GB, 24.4%)
+│   └── [0-7]                    ( 14.6 GB, 24.4%)
+│       ├── img_mlp              (  5.1 GB,  8.4%)
+│       │   └── [0,2]            (  5.1 GB,  8.4%)
+│       │       └── weight       (  5.1 GB,  8.4% | BF16)  [36864, 6144]
+│       ├── txt_mlp              (  5.1 GB,  8.4%)
+│       │   └── [0,2]            (  5.1 GB,  8.4%)
+│       │       └── weight       (  5.1 GB,  8.4% | BF16)  [36864, 6144]
+│       ├── img_attn             (  2.3 GB,  3.7%)
+│       │   ├── qkv              (  1.7 GB,  2.8%)
+│       │   │   └── weight       (  1.7 GB,  2.8% | BF16)  [18432, 6144]
+│       │   ├── proj             (576.0 MB,  0.9%)
+│       │   │   └── weight       (576.0 MB,  0.9% | BF16)  [6144, 6144]
+│       │   └── norm             (  4.0 KB,  0.0%)
+│       │       ├── key_norm     (  2.0 KB,  0.0%)
+│       │       │   └── scale    (  2.0 KB,  0.0% | BF16)  [128]
+│       │       └── query_norm   (  2.0 KB,  0.0%)
+│       │           └── scale    (  2.0 KB,  0.0% | BF16)  [128]
+│       └── txt_attn             (  2.3 GB,  3.7%)
+│           ├── qkv              (  1.7 GB,  2.8%)
+│           │   └── weight       (  1.7 GB,  2.8% | BF16)  [18432, 6144]
+│           ├── proj             (576.0 MB,  0.9%)
+│           │   └── weight       (576.0 MB,  0.9% | BF16)  [6144, 6144]
+│           └── norm             (  4.0 KB,  0.0%)
+│               ├── key_norm     (  2.0 KB,  0.0%)
+│               │   └── scale    (  2.0 KB,  0.0% | BF16)  [128]
+│               └── query_norm   (  2.0 KB,  0.0%)
+│                   └── scale    (  2.0 KB,  0.0% | BF16)  [128]
+├── double_stream_modulation_img (432.0 MB,  0.7%)
+│   └── lin                      (432.0 MB,  0.7%)
+│       └── weight               (432.0 MB,  0.7% | BF16)  [36864, 6144]
+├── double_stream_modulation_txt (432.0 MB,  0.7%)
+│   └── lin                      (432.0 MB,  0.7%)
+│       └── weight               (432.0 MB,  0.7% | BF16)  [36864, 6144]
+├── single_stream_modulation     (216.0 MB,  0.4%)
+│   └── lin                      (216.0 MB,  0.4%)
+│       └── weight               (216.0 MB,  0.4% | BF16)  [18432, 6144]
+├── txt_in                       (180.0 MB,  0.3%)
+│   └── weight                   (180.0 MB,  0.3% | BF16)  [6144, 15360]
+├── final_layer                  (145.5 MB,  0.2%)
+│   ├── adaLN_modulation         (144.0 MB,  0.2%)
+│   │   └── 1                    (144.0 MB,  0.2%)
+│   │       └── weight           (144.0 MB,  0.2% | BF16)  [12288, 6144]
+│   └── linear                   (  1.5 MB,  0.0%)
+│       └── weight               (  1.5 MB,  0.0% | BF16)  [128, 6144]
+├── guidance_in                  ( 75.0 MB,  0.1%)
+│   ├── out_layer                ( 72.0 MB,  0.1%)
+│   │   └── weight               ( 72.0 MB,  0.1% | BF16)  [6144, 6144]
+│   └── in_layer                 (  3.0 MB,  0.0%)
+│       └── weight               (  3.0 MB,  0.0% | BF16)  [6144, 256]
+├── time_in                      ( 75.0 MB,  0.1%)
+│   ├── out_layer                ( 72.0 MB,  0.1%)
+│   │   └── weight               ( 72.0 MB,  0.1% | BF16)  [6144, 6144]
+│   └── in_layer                 (  3.0 MB,  0.0%)
+│       └── weight               (  3.0 MB,  0.0% | BF16)  [6144, 256]
+└── img_in                       (  1.5 MB,  0.0%)
+    └── weight                   (  1.5 MB,  0.0% | BF16)  [6144, 128]
